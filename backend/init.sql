@@ -33,4 +33,7 @@ VALUES
   ('House of the Dragon', 'Fantasía / Drama', 2022, 18),
   ('Demon Slayer', 'Anime / Acción', 2019, 17),
   ('The Bear', 'Drama / Comedia', 2022, 15);
+  ('Oregairu', 'Anime / Romance', 2013, 14);
+  ('I Made Friends with the Second Prettiest Girl in my Class', 'Anime / Romance', 2026, 5);
+  ('Vanitas no Carte', 'Anime / Vampiros', 2021, 12);
 
